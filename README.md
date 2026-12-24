@@ -1,85 +1,90 @@
 # ANN-Regression-California-Housing-Price-Prediction
 
-1. Project Overview
-This project focuses on predicting house prices using an Artificial Neural Network (ANN) Regression model.
+## Project Overview
+This project uses an Artificial Neural Network (ANN) Regression model to predict California house prices based on various housing features. The model is developed using TensorFlow and Keras.
 
-The California Housing dataset is used to train the model to understand the relationship between different housing features and house prices.
+## Objective
+To build and train an ANN Regression model that predicts continuous numerical values (house prices) using housing-related input features.
 
-2. Objective
-The main objective of this project is to build an ANN Regression model that can predict continuous numerical values (house prices) based on input features.
+## Dataset Description
+- **Dataset:** California Housing Dataset
+- **Total Records:** 20,640
+- **Input Features:** 8
+- **Target Variable:** `MedHouseVal`
 
-3. Dataset Description
-Dataset: California Housing Dataset
+### Features
+- MedInc – Median Income
+- HouseAge – House Age
+- AveRooms – Average Rooms
+- AveBedrms – Average Bedrooms
+- Population – Population
+- AveOccup – Average Occupancy
+- Latitude – Latitude
+- Longitude – Longitude
 
-Total Records: 20,640
-Input Features: 8
-Target Variable: MedHouseVal
-The dataset contains information about housing characteristics such as:
+## Technologies Used
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- TensorFlow / Keras
 
-Median Income
-House Age
-Average Rooms
-Average Bedrooms
-Population
-Average Occupancy
-Latitude
-Longitude
-4. Technologies Used
-Python
-Jupyter Notebook
-Pandas
-NumPy
-Matplotlib
-Seaborn
-Scikit-learn
-TensorFlow / Keras
-5. Project Workflow
-Understanding the business problem
-Loading the dataset
-Exploratory Data Analysis (EDA)
-Handling missing values and duplicate records
-Separating input features (X) and target variable (y)
-Splitting the dataset into training, validation and testing sets
-Feature scaling using StandardScaler
-Building the ANN Regression model
-Compiling the model using Adam optimizer and Mean Squared Error loss
-Training the model
-Applying callbacks such as EarlyStopping and ModelCheckpoint
-Evaluating model performance
-Visualizing actual vs predicted values
-6. ANN Model Architecture
-The ANN model consists of:
+## Project Workflow
+1. Business Problem Understanding
+2. Dataset Loading
+3. Exploratory Data Analysis (EDA)
+4. Missing Values and Duplicate Handling
+5. Feature and Target Separation
+6. Train, Validation, and Test Split
+7. Feature Scaling using StandardScaler
+8. ANN Model Building
+9. Model Compilation using Adam Optimizer and MSE Loss
+10. Model Training
+11. Applying EarlyStopping and ModelCheckpoint Callbacks
+12. Model Evaluation
+13. Actual vs. Predicted Visualization
 
-Input Layer
-First Hidden Layer – 64 neurons with Tanh activation
-Dropout Layer – 0.2
-Second Hidden Layer – 32 neurons with Tanh activation
-Dropout Layer – 0.1
-Output Layer – 1 neuron with Linear activation
-7. Model Evaluation
-The model performance is evaluated using the following metrics:
+## ANN Model Architecture
+The ANN model consists of the following layers:
 
-MAE: Mean Absolute Error
-MSE: Mean Squared Error
-RMSE: Root Mean Squared Error
-R² Score: Measures how well the model explains variations in the target values.
-8. Visualizations
-The following visualizations are included:
+| Layer | Configuration |
+|---|---|
+| Input Layer | 8 Input Features |
+| Hidden Layer 1 | 64 Neurons, Tanh Activation |
+| Dropout Layer 1 | 0.2 |
+| Hidden Layer 2 | 32 Neurons, Tanh Activation |
+| Dropout Layer 2 | 0.1 |
+| Output Layer | 1 Neuron, Linear Activation |
 
-Target variable distribution
-Training and validation loss graph
-Actual vs Predicted values graph
-9. Conclusion
-In this project, an Artificial Neural Network was developed for California house price prediction. Data preprocessing, feature scaling, model training and evaluation were performed.
+## Model Evaluation Metrics
+The model performance is evaluated using:
 
-The model's performance was analyzed using regression evaluation metrics and visualizations.
+- **MAE:** Mean Absolute Error
+- **MSE:** Mean Squared Error
+- **RMSE:** Root Mean Squared Error
+- **R² Score:** Measures how well the model explains variations in house prices.
 
-This project helped in understanding how Artificial Neural Networks can be applied to real-world regression problems.
+## Visualizations
+- Target Variable Distribution
+- Training and Validation Loss Graph
+- Actual vs. Predicted House Prices
 
-10. Project Files
-ANN_Regression.ipynb – Jupyter Notebook containing the complete implementation.
-README.md – Project documentation.
-housing.csv – Dataset file (if downloaded and used locally).
-Project Type: Machine Learning – ANN Regression
-Dataset: California Housing Dataset
-Framework: TensorFlow / Keras
+## Conclusion
+An Artificial Neural Network Regression model was developed to predict California house prices. The project covers the complete machine learning workflow, including data preprocessing, feature scaling, ANN architecture design, model training, and performance evaluation.
+
+This project helped demonstrate the application of deep learning techniques to real-world regression problems.
+
+## Project Files
+- `ANN_Regression.ipynb` – Complete project implementation.
+- `README.md` – Project documentation.
+- `housing.csv` – Dataset file (if downloaded and used locally).
+
+---
+
+**Project Type:** Machine Learning – ANN Regression  
+**Dataset:** California Housing Dataset  
+**Framework:** TensorFlow / Keras  
+**Language:** Python
